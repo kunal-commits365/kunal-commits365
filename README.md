@@ -2,7 +2,7 @@
 
 **Backend-focused Software Engineer in training | BCA Student**
 
-I'm building real backend systems and an AI video editor — not just tutorials. Currently aiming for a **Software Engineering / Backend role by mid-January 2027**.
+I'm building real backend systems and an AI video editor — not just tutorials. Currently aiming for a **Software Engineering / Backend role.
 
 > Code. Break. Fix. Repeat. — but now with tests, and a reason for every fix.
 
@@ -12,8 +12,7 @@ I'm building real backend systems and an AI video editor — not just tutorials.
 
 - **ForgeCut** — AI-native, browser-based video editor. Upload footage, describe edits in plain English, get a non-destructive multi-track timeline. MVP done: resumable uploads, transcript search + cuts, AI planner, word-synced captions, B-roll, loudness-normalised 1080p export.
 - **CSV Upload + Processing** — Multer + Docker / Redis + BullMQ + `csv-parse`. Strict validation, background jobs, failed rows reported — not silently dropped.
-- **LeetCode** — 92 solved, focused on prefix sums, arrays & backend-relevant DSA.
-
+- **LeetCode** — solving problem in c++ and build problem solving abilities
 ---
 
 ### 🛠️ Tech I actually use
@@ -59,5 +58,5 @@ I'm building real backend systems and an AI video editor — not just tutorials.
 
 - [ ] Ship ForgeCut end-to-end test with a real clip
 - [ ] Push the CSV BullMQ project to GitHub
-- [ ] Keep the LeetCode streak going — prefix sums → sliding window
-- [ ] Get placed by mid-Jan 2027
+- [ ] Keep the LeetCode streak going
+
