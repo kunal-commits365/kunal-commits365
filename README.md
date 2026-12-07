@@ -50,7 +50,7 @@ I'm building real backend systems and an AI video editor — not just tutorials.
 ![Kunni's GitHub stats](https://github-readme-stats.vercel.app/api?username=kunal-commits365&show_icons=true&theme=tokyonight&hide_border=true)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kunal-commits365&layout=compact&theme=tokyonight&hide_border=true)
 
-**LeetCode:** [kunni099](https://leetcode.com/u/kunni099/) — 92 problems solved
+**LeetCode:** [kunni099](https://leetcode.com/u/kunni099/) 
 
 ---
 
